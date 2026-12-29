@@ -1,0 +1,12 @@
+test -d XFoil-lib/ || mkdir -p XFoil-lib/
+cd XFoil-lib/ && ( test -e Makefile || /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/XFoil-lib/XFoil-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib ) && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile 
+make[1]: Nothing to be done for `first'.
+test -d flow5-lib/ || mkdir -p flow5-lib/
+cd flow5-lib/ && ( test -e Makefile || /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-lib/flow5-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib ) && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile 
+make[1]: Nothing to be done for `first'.
+test -d flow5-io-lib/ || mkdir -p flow5-io-lib/
+cd flow5-io-lib/ && ( test -e Makefile || /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-io-lib/flow5-io-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib ) && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile 
+make[1]: Nothing to be done for `first'.
+test -d flow5-app/ || mkdir -p flow5-app/
+cd flow5-app/ && ( test -e Makefile || /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-app/flow5-app.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib ) && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile 
+make[1]: Nothing to be done for `first'.

@@ -1,0 +1,12 @@
+cd XFoil-lib/ && /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/XFoil-lib/XFoil-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib
+cd XFoil-lib/ && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile qmake_all
+make[1]: Nothing to be done for `qmake_all'.
+cd flow5-lib/ && /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-lib/flow5-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib
+cd flow5-lib/ && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile qmake_all
+make[1]: Nothing to be done for `qmake_all'.
+cd flow5-io-lib/ && /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-io-lib/flow5-io-lib.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib
+cd flow5-io-lib/ && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile qmake_all
+make[1]: Nothing to be done for `qmake_all'.
+cd flow5-app/ && /opt/homebrew/opt/qtbase/bin/qmake -o Makefile /Users/shoh/shoh95/Programming/flow5/flow5-app/flow5-app.pro CONFIG+=release QMAKE_APPLE_DEVICE_ARCHS=arm64 INCLUDEPATH+=/opt/homebrew/include INCLUDEPATH+=/opt/homebrew/include/opencascade LIBS+=-L/opt/homebrew/lib
+cd flow5-app/ && /Library/Developer/CommandLineTools/usr/bin/make -f Makefile qmake_all
+make[1]: Nothing to be done for `qmake_all'.

@@ -12579,34 +12579,34 @@ objects/main.o: ../../flow5-app/globals/main.cpp /opt/homebrew/include/QtCore/Qt
 		../../flow5-app/interfaces/opengl/views/shadloc.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o objects/main.o ../../flow5-app/globals/main.cpp
 
-objects/mainframe.o: ../../flow5-app/globals/mainframe.cpp /opt/homebrew/include/QtWidgets/QApplication \
+objects/mainframe.o: ../../flow5-app/globals/mainframe.cpp /opt/homebrew/include/QtGui/QAction \
+		/opt/homebrew/include/QtGui/qaction.h \
+		/opt/homebrew/include/QtWidgets/QApplication \
 		/opt/homebrew/include/QtWidgets/qapplication.h \
-		/opt/homebrew/include/QtGui/QScreen \
-		/opt/homebrew/include/QtGui/qscreen.h \
-		/opt/homebrew/include/QtWidgets/QMenuBar \
-		/opt/homebrew/include/QtWidgets/qmenubar.h \
 		/opt/homebrew/include/QtGui/QClipboard \
 		/opt/homebrew/include/QtGui/qclipboard.h \
-		/opt/homebrew/include/QtWidgets/QToolTip \
-		/opt/homebrew/include/QtWidgets/qtooltip.h \
-		/opt/homebrew/include/QtCore/QProcess \
-		/opt/homebrew/include/QtCore/qprocess.h \
-		/opt/homebrew/include/QtWidgets/QMessageBox \
-		/opt/homebrew/include/QtWidgets/qmessagebox.h \
-		/opt/homebrew/include/QtGui/QKeyEvent \
-		/opt/homebrew/include/QtGui/qevent.h \
-		/opt/homebrew/include/QtWidgets/QToolBar \
-		/opt/homebrew/include/QtWidgets/qtoolbar.h \
-		/opt/homebrew/include/QtWidgets/QDockWidget \
-		/opt/homebrew/include/QtWidgets/qdockwidget.h \
-		/opt/homebrew/include/QtGui/QAction \
-		/opt/homebrew/include/QtGui/qaction.h \
-		/opt/homebrew/include/QtWidgets/QStatusBar \
-		/opt/homebrew/include/QtWidgets/qstatusbar.h \
 		/opt/homebrew/include/QtGui/QDesktopServices \
 		/opt/homebrew/include/QtGui/qdesktopservices.h \
+		/opt/homebrew/include/QtWidgets/QDockWidget \
+		/opt/homebrew/include/QtWidgets/qdockwidget.h \
 		/opt/homebrew/include/QtWidgets/QFileDialog \
 		/opt/homebrew/include/QtWidgets/qfiledialog.h \
+		/opt/homebrew/include/QtGui/QKeyEvent \
+		/opt/homebrew/include/QtGui/qevent.h \
+		/opt/homebrew/include/QtWidgets/QMenuBar \
+		/opt/homebrew/include/QtWidgets/qmenubar.h \
+		/opt/homebrew/include/QtWidgets/QMessageBox \
+		/opt/homebrew/include/QtWidgets/qmessagebox.h \
+		/opt/homebrew/include/QtCore/QSaveFile \
+		/opt/homebrew/include/QtCore/qsavefile.h \
+		/opt/homebrew/include/QtGui/QScreen \
+		/opt/homebrew/include/QtGui/qscreen.h \
+		/opt/homebrew/include/QtWidgets/QStatusBar \
+		/opt/homebrew/include/QtWidgets/qstatusbar.h \
+		/opt/homebrew/include/QtWidgets/QToolBar \
+		/opt/homebrew/include/QtWidgets/qtoolbar.h \
+		/opt/homebrew/include/QtWidgets/QToolTip \
+		/opt/homebrew/include/QtWidgets/qtooltip.h \
 		/opt/homebrew/include/gmsh.h \
 		../../flow5-app/globals/mainframe.h \
 		/opt/homebrew/include/QtWidgets/QMainWindow \
